@@ -283,7 +283,7 @@ footer { padding: 20px 0 40px; font-size: 0.9rem; }
 <section id="munkak" aria-labelledby="munkak-cim">
   <div class="wrap">
     <p class="eyebrow"><span class="hu">Esettanulmányok</span><span class="en">Case studies</span></p>
-    <h2 id="munkak-cim"><span class="hu">Három szolgáltatás, három különböző lánc</span><span class="en">Three services, three different chains</span></h2>
+    <h2 id="munkak-cim"><span class="hu">Két szolgáltatás, két különböző lánc</span><span class="en">Two services, two different chains</span></h2>
 
     <!-- TRUEVIEW -->
     <article class="case frame" id="trueview">
@@ -435,78 +435,6 @@ footer { padding: 20px 0 40px; font-size: 0.9rem; }
       </ul>
     </article>
 
-    <!-- VATERA COLLECT -->
-    <article class="case frame" id="vatera-collect">
-      <span class="frame-label">Vatera Collect</span>
-      <header>
-        <h3 style="margin:0;font-size:1.5rem">Vatera Collect</h3>
-        <span class="meta hu">Jófogás & Vatera · kísérleti aukciós platform gyűjtőknek és kereskedőknek</span>
-        <span class="meta en">Jófogás & Vatera · experimental auction platform for collectors and dealers</span>
-      </header>
-      <div class="tags">
-        <span class="tag hu">Munkafolyamat-tervezés</span><span class="tag en">Workflow design</span>
-        <span class="tag hu">Információs architektúra</span><span class="tag en">Information architecture</span>
-        <span class="tag">MCP-ready design system</span>
-      </div>
-      <dl class="summary">
-        <div class="sticky tilt-l"><dt><span class="hu">Kihívás</span><span class="en">Challenge</span></dt>
-          <dd class="hu">Gyűjtői tételek tömeges feltöltése és szakértői bírálata két szerepkörrel: a hirdetést feladó és a szakértő.</dd>
-          <dd class="en">Bulk listing upload and expert review of collectible items, with two roles: the seller and the expert.</dd></div>
-        <div class="sticky tilt-r"><dt><span class="hu">Szerepem</span><span class="en">My role</span></dt>
-          <dd class="hu">Megterveztem a tömeges feltöltés és a szakértői bírálat munkafolyamatát, valamint a személyes menü új információs architektúráját.</dd>
-          <dd class="en">I designed the bulk upload and expert review workflow, and the new information architecture of the personal menu.</dd></div>
-        <div class="sticky tilt-r"><dt><span class="hu">Mit csináltam</span><span class="en">What I did</span></dt>
-          <dd class="hu">Strukturált bírálati döntések, egyeztetés a PM-mel és a fejlesztőkkel, az ügyfélszolgálat bevonása, validálás 3 ügyfélszolgálati munkatárssal.</dd>
-          <dd class="en">Structured review decisions, alignment with the PM and developers, involving customer service, validation with 3 customer service reps.</dd></div>
-        <div class="sticky tilt-l"><dt><span class="hu">Eredmény</span><span class="en">Result</span></dt>
-          <dd class="hu">Kísérleti fázis, mért eredmény még nincs. Tervezett mutatók: átfutási idő, elutasítási arány, újraküldések.</dd>
-          <dd class="en">Experimental phase, no measured results yet. Planned metrics: lead time, rejection rate, resubmissions.</dd></div>
-      </dl>
-
-      <div class="figure" role="img" aria-label="Bírálati folyamat: feladó, tömeges feltöltés, szakértő, döntés / Review flow: seller, bulk upload, expert, decision">
-        <svg viewBox="0 0 760 190" xmlns="http://www.w3.org/2000/svg">
-          <defs><marker id="ar2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--ink)"/></marker></defs>
-          <g fill="var(--sticky)" stroke="none">
-            <rect x="4" y="66" width="130" height="56" rx="10"/>
-            <rect x="170" y="66" width="130" height="56" rx="10"/>
-            <rect x="336" y="66" width="130" height="56" rx="10"/>
-            <rect x="530" y="6" width="226" height="44" rx="10" stroke="var(--accent)" stroke-width="2.5"/>
-            <rect x="530" y="72" width="226" height="44" rx="10"/>
-            <rect x="530" y="138" width="226" height="44" rx="10"/>
-          </g>
-          <g stroke="var(--ink)" stroke-width="1.5" fill="none" marker-end="url(#ar2)">
-            <line x1="136" y1="94" x2="166" y2="94"/><line x1="302" y1="94" x2="332" y2="94"/>
-            <path d="M468,94 C500,94 500,28 526,28"/><line x1="468" y1="94" x2="526" y2="94"/><path d="M468,94 C500,94 500,160 526,160"/>
-          </g>
-          <g font-size="14" font-weight="600" fill="var(--on-light)" text-anchor="middle">
-            <text x="69" y="99"><tspan class="hu">Feladó</tspan><tspan class="en">Seller</tspan></text>
-            <text x="235" y="91"><tspan class="hu">Tömeges</tspan><tspan class="en">Bulk</tspan></text>
-            <text x="235" y="109"><tspan class="hu">feltöltés</tspan><tspan class="en">upload</tspan></text>
-            <text x="401" y="99"><tspan class="hu">Szakértő</tspan><tspan class="en">Expert</tspan></text>
-            <text x="643" y="33"><tspan class="hu">Elfogadás</tspan><tspan class="en">Accept</tspan></text>
-            <text x="643" y="99"><tspan class="hu">Információkérés + indoklás</tspan><tspan class="en">Request info + reason</tspan></text>
-            <text x="643" y="165"><tspan class="hu">Elutasítás + indoklás</tspan><tspan class="en">Reject + reason</tspan></text>
-          </g>
-        </svg>
-      </div>
-
-      <ul class="hu">
-        <li>A szakértő három döntést hozhat: Elfogadás, Információkérés, Elutasítás. Utóbbi kettőnél kötelező az indoklás és az ok kiválasztása egy listából, így a döntések később elemezhetők.</li>
-        <li>Az első változatban tételenként bírálnak: tudatos kompromisszum a gyors indulásért.</li>
-        <li>A PM-mel tisztáztuk a funkciókat és a teljes munkafolyamatot, a fejlesztőkkel minden nagyobb mérföldkőnél egyeztettem.</li>
-        <li>Bevontam az ügyfélszolgálatot, mert ők a napi használók, és hozzájuk futnak be a panaszok. Az új munkafolyamat a korábbi folyamat ismert problémáira ad választ.</li>
-        <li>A csomagajánlatok részleges vagy teljes visszamondására mappastruktúrát terveztem, a bírálatnál is használt tömeges műveleti modullal. Eddig ezeket az ügyfélszolgálat kézzel törölte.</li>
-        <li>A design systemet kifejezetten MCP-szerverre készen építettem fel, hogy AI-eszközök is közvetlenül használhassák.</li>
-      </ul>
-      <ul class="en">
-        <li>The expert has three decisions: Accept, Request info, Reject. The last two require a reason picked from a list, so decisions can be analysed later.</li>
-        <li>The first version reviews item by item: a deliberate trade-off for a faster launch.</li>
-        <li>I clarified features and the full workflow with the PM, and aligned with developers at every major milestone.</li>
-        <li>I involved customer service, as they are the daily users and the first to receive complaints. The new workflow answers known problems of the previous process.</li>
-        <li>For partial or full cancellation of bundle offers I designed a folder structure, reusing the bulk action module from expert review. Until then customer service deleted these by hand.</li>
-        <li>I built the design system to be MCP-server ready, so AI tools can use it directly.</li>
-      </ul>
-    </article>
 
     <p class="note lined hu">Több munkám vizuális anyaga a <a href="https://www.behance.net/gergocs_tamas">Behance-profilomon</a> érhető el.</p>
     <p class="note lined en">Visuals of more of my work are on my <a href="https://www.behance.net/gergocs_tamas">Behance profile</a>.</p>
